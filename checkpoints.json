@@ -1,0 +1,50 @@
+[
+  {
+    "id": "C1",
+    "name": "Main Gate",
+    "x": -1.25,
+    "y": 3.75
+  },
+  {
+    "id": "C2",
+    "name": "Open Interlocked Area",
+    "x": 125.0,
+    "y": 187.25
+  },
+  {
+    "id": "C3",
+    "name": "Gate 2",
+    "x": -1.25,
+    "y": 165.0
+  },
+  {
+    "id": "C4",
+    "name": "Lecture Complex",
+    "x": 57.5,
+    "y": 175.0
+  },
+  {
+    "id": "C5",
+    "name": "Parking",
+    "x": 97.5,
+    "y": 175.0
+  },
+  {
+    "id": "C6",
+    "name": "Girls Hostel",
+    "x": 164.5,
+    "y": 259.25
+  },
+  {
+    "id": "C7",
+    "name": "Hostels (top road)",
+    "x": 65.0,
+    "y": 286.25
+  },
+  {
+    "id": "C8",
+    "name": "Faculty Houses",
+    "x": 164.5,
+    "y": 218.75
+  }
+]

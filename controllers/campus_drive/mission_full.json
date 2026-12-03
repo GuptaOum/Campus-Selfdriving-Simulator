@@ -1,0 +1,5 @@
+{
+  "start": "outside_main_gate",
+  "stops": ["canteen", "h_block", "chemical_block", "faculty_houses", "girls_hostel", "main_portico"],
+  "park": "R1"
+}

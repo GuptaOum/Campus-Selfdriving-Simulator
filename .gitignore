@@ -1,0 +1,16 @@
+# runtime output
+__pycache__/
+*.pyc
+controllers/campus_drive/bot_log.txt
+controllers/campus_drive/run_log.csv
+controllers/campus_drive/commands.txt
+controllers/campus_drive/autoquit
+controllers/campus_drive/record
+# large / work-in-progress files
+campus_bot_mission.mp4
+screenshot_*.png
+*_preview.png
+preview_*.png
+mural_overview.png
+worlds/_*.wbt
+worlds/.*.wbproj
